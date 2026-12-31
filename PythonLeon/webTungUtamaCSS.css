@@ -1,0 +1,97 @@
+* {
+box-sizing: border-box;
+user-select: none;
+-moz-user-select: none;
+-webkit-user-select: none;
+-ms-user-select:none;
+-o-user-select:none; 
+}
+
+body {
+    background-color: rgb(206, 206, 206);
+    min-height: 1000vh;
+    position: relative;
+    margin: 0;
+    flex-direction: column;
+}
+
+.secret{
+    color: rgb(206, 206, 206);
+    display: flex;
+}
+
+.dasarjorok-div{
+    background-color:rgb(158, 158, 158);
+}
+.jorok-ul{
+    border: 5px solid rgb(0, 0, 0);
+    padding: 5px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.jorik-li{
+    padding: 10px;
+    display: flex;
+    border: 3px solid rgb(255, 255, 255);
+    color: white;
+    background-color: rgb(85, 85, 85);
+    margin: 5px
+}
+
+.jorik-li:hover{
+    background-color: #000000;
+}
+
+.link-navbar{
+    color: white;
+    text-decoration: none;
+}
+
+a:hover{
+    animation: warnaP 200ms linear infinite;
+}
+
+@keyframes warnaP {
+    0%      {color: red;}
+    16%     {color: orange;}
+    33%     {color: yellow;}
+    50%     {color: greenyellow;}
+    66%     {color: rgb(0, 191, 255);}
+    83%     {color: rgb(255, 96, 255);}
+    100%    {color: red}
+}  
+
+a:hover{
+    color: bisque;
+}
+
+.kosong-foot{
+    height: 1000px;
+}
+
+footer{
+    /* position: flex;
+    flex-direction: column;
+    bottom: -100;
+    position: absolute; */
+    /* padding-bottom: 20px; */
+    padding-bottom: 20px;
+}
+
+.tengahkan {
+    
+    display:flex;
+    justify-content: center;
+    min-height: inherit;
+    align-items: flex-end;
+}
+
+/* .container {
+    padding-left: 20px;
+    padding-right: 20px;
+} */
+
+@media screen <1000px{
+    
+}
